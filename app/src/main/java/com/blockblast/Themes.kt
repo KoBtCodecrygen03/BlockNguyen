@@ -1,5 +1,7 @@
 package com.blockblast
 
+import android.graphics.Color
+
 data class GameTheme(
     val name: String,
     val bgTop: Int,
